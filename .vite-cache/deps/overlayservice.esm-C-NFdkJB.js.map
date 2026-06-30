@@ -1,0 +1,1 @@
+{"version":3,"file":"overlayservice.esm-C-NFdkJB.js","names":[],"sources":["../../node_modules/primereact/overlayservice/overlayservice.esm.js"],"sourcesContent":["'use client';\nimport { EventBus } from 'primereact/utils';\n\nvar OverlayService = EventBus();\n\nexport { OverlayService };\n"],"x_google_ignoreList":[0],"mappings":";;AAGA,IAAI,iBAAiB,UAAU"}

@@ -1,0 +1,224 @@
+{
+  "hash": "e1fe3715",
+  "configHash": "d70602a2",
+  "lockfileHash": "1b596392",
+  "browserHash": "ab26a27a",
+  "optimized": {
+    "axios": {
+      "src": "../../node_modules/axios/index.js",
+      "file": "axios.js",
+      "fileHash": "a28f97ce",
+      "needsInterop": false
+    },
+    "primereact/api": {
+      "src": "../../node_modules/primereact/api/api.esm.js",
+      "file": "primereact_api.js",
+      "fileHash": "f2ad4dc9",
+      "needsInterop": false
+    },
+    "primereact/avatar": {
+      "src": "../../node_modules/primereact/avatar/avatar.esm.js",
+      "file": "primereact_avatar.js",
+      "fileHash": "3e879b45",
+      "needsInterop": false
+    },
+    "primereact/badge": {
+      "src": "../../node_modules/primereact/badge/badge.esm.js",
+      "file": "primereact_badge.js",
+      "fileHash": "0695e9d1",
+      "needsInterop": false
+    },
+    "primereact/button": {
+      "src": "../../node_modules/primereact/button/button.esm.js",
+      "file": "primereact_button.js",
+      "fileHash": "5636cc27",
+      "needsInterop": false
+    },
+    "primereact/card": {
+      "src": "../../node_modules/primereact/card/card.esm.js",
+      "file": "primereact_card.js",
+      "fileHash": "599937fe",
+      "needsInterop": false
+    },
+    "primereact/column": {
+      "src": "../../node_modules/primereact/column/column.esm.js",
+      "file": "primereact_column.js",
+      "fileHash": "e9d3602a",
+      "needsInterop": false
+    },
+    "primereact/datatable": {
+      "src": "../../node_modules/primereact/datatable/datatable.esm.js",
+      "file": "primereact_datatable.js",
+      "fileHash": "cd68a6c9",
+      "needsInterop": false
+    },
+    "primereact/dropdown": {
+      "src": "../../node_modules/primereact/dropdown/dropdown.esm.js",
+      "file": "primereact_dropdown.js",
+      "fileHash": "249f4bda",
+      "needsInterop": false
+    },
+    "primereact/inputswitch": {
+      "src": "../../node_modules/primereact/inputswitch/inputswitch.esm.js",
+      "file": "primereact_inputswitch.js",
+      "fileHash": "652dd446",
+      "needsInterop": false
+    },
+    "primereact/inputtext": {
+      "src": "../../node_modules/primereact/inputtext/inputtext.esm.js",
+      "file": "primereact_inputtext.js",
+      "fileHash": "1c69441a",
+      "needsInterop": false
+    },
+    "primereact/menu": {
+      "src": "../../node_modules/primereact/menu/menu.esm.js",
+      "file": "primereact_menu.js",
+      "fileHash": "c029eea1",
+      "needsInterop": false
+    },
+    "primereact/menubar": {
+      "src": "../../node_modules/primereact/menubar/menubar.esm.js",
+      "file": "primereact_menubar.js",
+      "fileHash": "8160ca2b",
+      "needsInterop": false
+    },
+    "primereact/message": {
+      "src": "../../node_modules/primereact/message/message.esm.js",
+      "file": "primereact_message.js",
+      "fileHash": "c588029d",
+      "needsInterop": false
+    },
+    "primereact/password": {
+      "src": "../../node_modules/primereact/password/password.esm.js",
+      "file": "primereact_password.js",
+      "fileHash": "b698d842",
+      "needsInterop": false
+    },
+    "primereact/progressspinner": {
+      "src": "../../node_modules/primereact/progressspinner/progressspinner.esm.js",
+      "file": "primereact_progressspinner.js",
+      "fileHash": "f705d8d9",
+      "needsInterop": false
+    },
+    "primereact/radiobutton": {
+      "src": "../../node_modules/primereact/radiobutton/radiobutton.esm.js",
+      "file": "primereact_radiobutton.js",
+      "fileHash": "5599a1f8",
+      "needsInterop": false
+    },
+    "primereact/toast": {
+      "src": "../../node_modules/primereact/toast/toast.esm.js",
+      "file": "primereact_toast.js",
+      "fileHash": "b4125157",
+      "needsInterop": false
+    },
+    "react-dom": {
+      "src": "../../node_modules/react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "8b0f7868",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "b4a0403c",
+      "needsInterop": true
+    },
+    "react-hook-form": {
+      "src": "../../node_modules/react-hook-form/dist/index.esm.mjs",
+      "file": "react-hook-form.js",
+      "fileHash": "76a21583",
+      "needsInterop": false
+    },
+    "react-router-dom": {
+      "src": "../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "c89772dc",
+      "needsInterop": false
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "05d4e18d",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "219db3c0",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../node_modules/react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "595e0f81",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "api.esm-BBuHXoxA": {
+      "file": "api.esm-BBuHXoxA.js",
+      "isDynamicEntry": false
+    },
+    "chunk-CYJPkc-J": {
+      "file": "chunk-CYJPkc-J.js",
+      "isDynamicEntry": false
+    },
+    "componentbase.esm-DVPoRFzG": {
+      "file": "componentbase.esm-DVPoRFzG.js",
+      "isDynamicEntry": false
+    },
+    "csstransition.esm-Byd9iOdc": {
+      "file": "csstransition.esm-Byd9iOdc.js",
+      "isDynamicEntry": false
+    },
+    "dropdown.esm-CEp07cfQ": {
+      "file": "dropdown.esm-CEp07cfQ.js",
+      "isDynamicEntry": false
+    },
+    "iconbase.esm-Dc-4LVHg": {
+      "file": "iconbase.esm-Dc-4LVHg.js",
+      "isDynamicEntry": false
+    },
+    "index.esm-2mivepE3": {
+      "file": "index.esm-2mivepE3.js",
+      "isDynamicEntry": false
+    },
+    "index.esm-5yxNvf5v": {
+      "file": "index.esm-5yxNvf5v.js",
+      "isDynamicEntry": false
+    },
+    "index.esm-B6NiQqXC": {
+      "file": "index.esm-B6NiQqXC.js",
+      "isDynamicEntry": false
+    },
+    "index.esm-DDbzBNrP": {
+      "file": "index.esm-DDbzBNrP.js",
+      "isDynamicEntry": false
+    },
+    "index.esm-oF_DYIn1": {
+      "file": "index.esm-oF_DYIn1.js",
+      "isDynamicEntry": false
+    },
+    "inputtext.esm-DWtCfxnU": {
+      "file": "inputtext.esm-DWtCfxnU.js",
+      "isDynamicEntry": false
+    },
+    "overlayservice.esm-C-NFdkJB": {
+      "file": "overlayservice.esm-C-NFdkJB.js",
+      "isDynamicEntry": false
+    },
+    "portal.esm-CPIe9xAD": {
+      "file": "portal.esm-CPIe9xAD.js",
+      "isDynamicEntry": false
+    },
+    "ripple.esm-DbyH6CW9": {
+      "file": "ripple.esm-DbyH6CW9.js",
+      "isDynamicEntry": false
+    },
+    "tooltip.esm-BzqaR8GR": {
+      "file": "tooltip.esm-BzqaR8GR.js",
+      "isDynamicEntry": false
+    }
+  }
+}
